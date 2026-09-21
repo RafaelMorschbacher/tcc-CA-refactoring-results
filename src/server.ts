@@ -1,5 +1,6 @@
-import app from "./app";
+import { createApp } from "./main";
 
+const app = createApp();
 const port = process.env.PORT ? parseInt(process.env.PORT) : 3000;
 
 app.listen(port, function () {
