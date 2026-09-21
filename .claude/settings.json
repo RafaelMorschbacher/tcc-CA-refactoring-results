@@ -1,0 +1,26 @@
+{
+  "defaultMode": "bypassPermissions",
+  "dangerouslySkipPermissions": true,
+  "permissions": {
+    "allow": [
+      "Read(//Users/i746705/Desktop/UFRGS/TCC-clean-arch-experiments/**)",
+      "Write(//Users/i746705/Desktop/UFRGS/TCC-clean-arch-experiments/**)",
+      "Edit(//Users/i746705/Desktop/UFRGS/TCC-clean-arch-experiments/**)",
+      "TodoWrite",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(grep:*)",
+      "Bash(cat:*)",
+      "Bash(sed:*)",
+      "Bash(cp:*)",
+      "Bash(mkdir:*)",
+      "Bash(mv:*)",
+      "Bash(rm:*)",
+      "Bash(npm:*)",
+      "Bash(npx tsc:*)",
+      "Bash(python3:*)",
+      "Bash(for:*)"
+    ],
+    "deny": []
+  }
+}
