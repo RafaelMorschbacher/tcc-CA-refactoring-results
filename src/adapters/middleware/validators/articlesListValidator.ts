@@ -1,0 +1,28 @@
+import { NextFunction, Response } from "express";
+import { Request } from "express-jwt";
+import { ValidationError } from "./validationTypes";
+
+export default async function articlesListValidator(
+  req: Request,
+  res: Response,
+  next: NextFunction
+) {
+  const { tag, author, favorited, limit, offset } = req.query;
+  const errors: ValidationError = {};
+  errors.query = [];
+
+  if (author && typeof author != "string") errors.query.push("author must be a string");
+  if (tag && typeof tag != "string") errors.query.push("tag must be a string");
+  if (favorited && typeof favorited != "string") errors.query.push("favorited must be a string");
+  if (limit && typeof limit != "string") errors.query.push("limit must be a string");
+  if (limit && typeof limit == "string") {
+    if (isNaN(parseInt(limit))) errors.query.push("limit is not a valid number");
+  }
+  if (offset && typeof offset != "string") errors.query.push("offset must be a string");
+  if (offset && typeof offset == "string") {
+    if (isNaN(parseInt(offset))) errors.query.push("offset is not a valid number");
+  }
+
+  if (errors.query.length > 0) return res.status(400).json({ errors });
+  return next();
+}
