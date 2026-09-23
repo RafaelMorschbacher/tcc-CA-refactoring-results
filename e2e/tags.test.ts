@@ -1,6 +1,6 @@
 import request from "supertest";
 import { Server } from "http";
-import app from "../src/app";
+import app from "../src/main";
 import { clearDatabase, disconnectDb } from "./helpers/db";
 
 let server: Server;
