@@ -1,6 +1,7 @@
-import app from "./app";
+import { createApp } from "./main";
 
 const port = process.env.PORT ? parseInt(process.env.PORT) : 3000;
+const app = createApp();
 
 app.listen(port, function () {
   console.log(`Express Server initiated listening on port ${port}`);

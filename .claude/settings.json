@@ -1,0 +1,8 @@
+{
+  "defaultMode": "bypassPermissions",
+  "dangerouslySkipPermissions": true,
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}

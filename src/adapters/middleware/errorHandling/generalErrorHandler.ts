@@ -1,0 +1,13 @@
+import { NextFunction, Request, Response } from "express";
+import logger from "../../../frameworks/logger";
+
+export default function generalErrorHandler(
+  err: Error,
+  _req: Request,
+  res: Response,
+  _next: NextFunction
+) {
+  logger.error(`Unhandled error in generalErrorHandler`);
+  logger.error(`${err.message}\n${err.name}\n${err.stack}`);
+  return res.sendStatus(500);
+}
