@@ -2,10 +2,10 @@
   "name": "realworld-express-prisma-backend",
   "version": "1.0.2",
   "description": "A RealWorld Backend API made with express + prisma",
-  "main": "dist/server.js",
+  "main": "dist/main.js",
   "scripts": {
     "build": "dotenv -e .env -- npx tsc",
-    "start": "node dist/server.js",
+    "start": "node dist/main.js",
     "start:debug": "DEBUG=express:* node dist/server.js",
     "develop": "DEBUG=express:* dotenv -e .env.development -- npx ts-node-dev --rs --clear --exit-child src/server.ts",
     "studio:develop": "dotenv -e .env.development -- npx prisma studio",
